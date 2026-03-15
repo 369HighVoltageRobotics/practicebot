@@ -1,0 +1,232 @@
+{
+  "Version": "1.0.0.0",
+  "LastState": 11,
+  "Modules": [
+    {
+      "ModuleName": "Front Left",
+      "ModuleId": 0,
+      "Encoder": {
+        "Id": 6,
+        "Name": "CANCoder: Front Left",
+        "Model": "CANCoder",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": null
+      },
+      "SteerMotor": {
+        "Id": 16,
+        "Name": "Talon FX: Steer Front Left",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "DriveMotor": {
+        "Id": 26,
+        "Name": "Talon FX: Drive Front Left",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "IsEncoderInverted": false,
+      "IsSteerInverted": true,
+      "SelectedEncoderType": "CANcoder",
+      "EncoderOffset": 0.0859375,
+      "DriveMotorSelectionState": 1,
+      "SteerMotorSelectionState": 1,
+      "SteerEncoderSelectionState": 1,
+      "IsModuleValidationComplete": true,
+      "ValidatedSteerId": 16,
+      "ValidatedDriveId": 26,
+      "ValidatedEncoderId": 6
+    },
+    {
+      "ModuleName": "Front Right",
+      "ModuleId": 1,
+      "Encoder": {
+        "Id": 7,
+        "Name": "CANCoder: Front Right",
+        "Model": "CANCoder",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": null
+      },
+      "SteerMotor": {
+        "Id": 17,
+        "Name": "Talon FX: Steer Front Right",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "DriveMotor": {
+        "Id": 27,
+        "Name": "Talon FX: Drive Front Right",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "IsEncoderInverted": false,
+      "IsSteerInverted": true,
+      "SelectedEncoderType": "CANcoder",
+      "EncoderOffset": 0.048095703125,
+      "DriveMotorSelectionState": 1,
+      "SteerMotorSelectionState": 1,
+      "SteerEncoderSelectionState": 1,
+      "IsModuleValidationComplete": true,
+      "ValidatedSteerId": 17,
+      "ValidatedDriveId": 27,
+      "ValidatedEncoderId": 7
+    },
+    {
+      "ModuleName": "Back Left",
+      "ModuleId": 2,
+      "Encoder": {
+        "Id": 8,
+        "Name": "CANCoder: Back Left",
+        "Model": "CANCoder",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": null
+      },
+      "SteerMotor": {
+        "Id": 18,
+        "Name": "Talon FX: Steer Back Left",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "DriveMotor": {
+        "Id": 28,
+        "Name": "Talon FX: Drive Back Left",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "IsEncoderInverted": false,
+      "IsSteerInverted": true,
+      "SelectedEncoderType": "CANcoder",
+      "EncoderOffset": -0.492431640625,
+      "DriveMotorSelectionState": 1,
+      "SteerMotorSelectionState": 1,
+      "SteerEncoderSelectionState": 1,
+      "IsModuleValidationComplete": true,
+      "ValidatedSteerId": 18,
+      "ValidatedDriveId": 28,
+      "ValidatedEncoderId": 8
+    },
+    {
+      "ModuleName": "Back Right",
+      "ModuleId": 3,
+      "Encoder": {
+        "Id": 9,
+        "Name": "CANCoder: Back Right",
+        "Model": "CANCoder",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": null
+      },
+      "SteerMotor": {
+        "Id": 19,
+        "Name": "Talon FX: Steer Back Right",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "DriveMotor": {
+        "Id": 29,
+        "Name": "Talon FX: Drive Back Right",
+        "Model": "Talon FX vers. C",
+        "CANbus": "EA3AABE84C32435320202059473417FF",
+        "CANbusFriendly": "DriveCAN",
+        "SelectedMotorType": {
+          "Name": "WCP Kraken x60",
+          "FreeSpeedRps": 96.7,
+          "SlipCurrentLimit": 120,
+          "StatorCurrentLimit": 60
+        }
+      },
+      "IsEncoderInverted": false,
+      "IsSteerInverted": true,
+      "SelectedEncoderType": "CANcoder",
+      "EncoderOffset": -0.096435546875,
+      "DriveMotorSelectionState": 1,
+      "SteerMotorSelectionState": 1,
+      "SteerEncoderSelectionState": 1,
+      "IsModuleValidationComplete": true,
+      "ValidatedSteerId": 19,
+      "ValidatedDriveId": 29,
+      "ValidatedEncoderId": 9
+    }
+  ],
+  "SwerveOptions": {
+    "Gyro": {
+      "Id": 4,
+      "Name": "Pigeon 2",
+      "Model": "Pigeon 2",
+      "CANbus": "EA3AABE84C32435320202059473417FF",
+      "CANbusFriendly": "DriveCAN",
+      "SelectedMotorType": null
+    },
+    "IsValidGyroCANbus": true,
+    "VerticalTrackSizeInches": 20.25,
+    "HorizontalTrackSizeInches": 20.25,
+    "WheelRadiusInches": 2.0,
+    "IsLeftSideInverted": false,
+    "IsRightSideInverted": true,
+    "SwerveModuleType": 5,
+    "SwerveModuleConfiguration": {
+      "ModuleBrand": 5,
+      "DriveRatio": 5.357142857142857,
+      "SteerRatio": 18.75,
+      "CouplingRatio": 3.125,
+      "CustomName": "L3+"
+    },
+    "HasVerifiedSteer": true,
+    "SelectedModuleManufacturer": "Swerve Drive Specialties (SDS)",
+    "HasVerifiedDrive": true,
+    "IsValidConfiguration": true
+  },
+  "TeamNumber": 369,
+  "schema_version": "1"
+}
